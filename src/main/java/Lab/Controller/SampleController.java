@@ -42,7 +42,6 @@ public class SampleController {
         return text;
     }
     /**
-     * TODO: extract a path variable from this endpoint and respond with it.
      * This should work the same as the above example. For example, an HTTP request to GET localhost:9000/long/1
      * should respond with "1".
      */
@@ -74,8 +73,8 @@ public class SampleController {
      * }
      */
     @PostMapping(value = "/requestbody")
-    public Sample postSample(){
+    public Sample postSample(@RequestBody Sample body){
         //you will need to change the method's parameters and return the extracted request body.
-        return null;
+        return body;
     }
 }
